@@ -1,0 +1,24 @@
+{
+  "Map": "de_mirage",
+  "Objective": "A",
+  "Status": "route-recording-required",
+  "BotController": {
+    "RequiredForReplay": true,
+    "ReplayNames": [
+      "mirage_a_entry",
+      "mirage_a_palace",
+      "mirage_a_support",
+      "mirage_a_utility",
+      "mirage_a_bomb"
+    ]
+  },
+  "RolePlan": [
+    { "Role": "Entry Fragger", "Count": 2, "Replay": "mirage_a_entry" },
+    { "Role": "AWPer", "Count": 1, "Replay": "mirage_a_support" },
+    { "Role": "Tactical", "Count": 2, "Replay": "mirage_a_utility" },
+    { "Role": "Rusher", "Count": 1, "Replay": "mirage_a_palace" },
+    { "Role": "Support", "Count": 3, "Replay": "mirage_a_support" },
+    { "Role": "Bomb Carrier", "Count": 1, "Replay": "mirage_a_bomb" }
+  ],
+  "Notes": "This is a route plan only. No coordinates or replay recordings are bundled because they must be captured and validated on the exact current map/nav version. Do not treat this file as an active autonomous route."
+}

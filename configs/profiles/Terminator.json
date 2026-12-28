@@ -1,0 +1,31 @@
+{
+  "ActiveProfile": "Terminator",
+  "CustomDifficulty": false,
+  "BotCount": 10,
+  "Settings": {
+    "Accuracy": 96,
+    "ReactionMs": 110,
+    "AimSpeed": 95,
+    "HeadChance": 52,
+    "BodyChance": 43,
+    "RecoilControl": 95,
+    "BurstControl": 95,
+    "LongRange": 94,
+    "MovingTarget": 90,
+    "MissChance": 5,
+    "DetectionRange": 3000,
+    "Fov": 120,
+    "SoundAwareness": 95,
+    "Prefire": 85,
+    "CounterStrafe": 95,
+    "CoverUse": 95,
+    "Reposition": 92,
+    "TeamPlay": 98,
+    "Retreat": 65,
+    "BombDefense": 95,
+    "SmokeUse": 90,
+    "FlashUse": 95,
+    "HeUse": 88,
+    "MolotovUse": 88
+  }
+}

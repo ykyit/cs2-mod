@@ -1,0 +1,4 @@
+NEFERIT BOT AI alpha 0.1.0
+This archive contains source code and configuration, not a prebuilt DLL.
+The current execution environment has no .NET SDK and no CS2 server, so compilation and in-game validation were not possible.
+See README_RU.md for the exact implemented/not-implemented matrix.

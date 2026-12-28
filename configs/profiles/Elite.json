@@ -1,0 +1,31 @@
+{
+  "ActiveProfile": "Elite",
+  "CustomDifficulty": false,
+  "BotCount": 10,
+  "Settings": {
+    "Accuracy": 88,
+    "ReactionMs": 170,
+    "AimSpeed": 82,
+    "HeadChance": 43,
+    "BodyChance": 50,
+    "RecoilControl": 82,
+    "BurstControl": 85,
+    "LongRange": 82,
+    "MovingTarget": 78,
+    "MissChance": 11,
+    "DetectionRange": 2500,
+    "Fov": 115,
+    "SoundAwareness": 82,
+    "Prefire": 70,
+    "CounterStrafe": 82,
+    "CoverUse": 82,
+    "Reposition": 80,
+    "TeamPlay": 90,
+    "Retreat": 55,
+    "BombDefense": 85,
+    "SmokeUse": 82,
+    "FlashUse": 85,
+    "HeUse": 75,
+    "MolotovUse": 75
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "ActiveProfile": "Rookie",
+  "CustomDifficulty": false,
+  "BotCount": 10,
+  "Settings": {
+    "Accuracy": 18,
+    "ReactionMs": 600,
+    "AimSpeed": 18,
+    "HeadChance": 8,
+    "BodyChance": 50,
+    "RecoilControl": 5,
+    "BurstControl": 20,
+    "LongRange": 20,
+    "MovingTarget": 18,
+    "MissChance": 55,
+    "DetectionRange": 1400,
+    "Fov": 100,
+    "SoundAwareness": 15,
+    "Prefire": 5,
+    "CounterStrafe": 15,
+    "CoverUse": 15,
+    "Reposition": 15,
+    "TeamPlay": 20,
+    "Retreat": 10,
+    "BombDefense": 20,
+    "SmokeUse": 15,
+    "FlashUse": 10,
+    "HeUse": 10,
+    "MolotovUse": 5
+  }
+}

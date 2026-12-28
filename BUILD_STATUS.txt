@@ -1,0 +1,12 @@
+BUILD STATUS: NOT COMPILED IN THIS ENVIRONMENT.
+
+The execution environment has no .NET SDK/compiler and no network access to install one. No DLL has been fabricated or renamed from a non-assembly file.
+
+To compile on Windows:
+1. Install .NET 8 SDK.
+2. Double-click build.bat (or run scripts/build.ps1 in PowerShell).
+3. The plugin folder will be created under dist/NeferitBotAI.
+
+A GitHub Actions workflow is included at .github/workflows/build.yml. After pushing the project to a GitHub repository, run the workflow and download its NEFERIT-BOT-AI-plugin artifact.
+
+Compilation and loading in a real CS2 server still need verification. The current source implements configuration/profile persistence and basic server commands only; it is not the complete tactical bot AI described in the specification.

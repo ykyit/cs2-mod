@@ -1,0 +1,31 @@
+{
+  "ActiveProfile": "Skilled",
+  "CustomDifficulty": false,
+  "BotCount": 10,
+  "Settings": {
+    "Accuracy": 52,
+    "ReactionMs": 390,
+    "AimSpeed": 45,
+    "HeadChance": 20,
+    "BodyChance": 58,
+    "RecoilControl": 40,
+    "BurstControl": 45,
+    "LongRange": 45,
+    "MovingTarget": 42,
+    "MissChance": 32,
+    "DetectionRange": 1800,
+    "Fov": 108,
+    "SoundAwareness": 48,
+    "Prefire": 30,
+    "CounterStrafe": 45,
+    "CoverUse": 42,
+    "Reposition": 42,
+    "TeamPlay": 52,
+    "Retreat": 30,
+    "BombDefense": 45,
+    "SmokeUse": 40,
+    "FlashUse": 35,
+    "HeUse": 35,
+    "MolotovUse": 30
+  }
+}
